@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --admin-dark: #0f172a;
+  --admin-purple: #4c1d95;
+  --employee-light: #f8fafc;
+}
+
+body {
+  @apply antialiased text-slate-900;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.admin-theme {
+  @apply bg-slate-950 text-slate-100 min-h-screen;
+}
+
+.employee-theme {
+  @apply bg-slate-50 text-slate-900 min-h-screen;
+}
